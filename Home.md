@@ -13,4 +13,4 @@ The first principle makes the number systems with bases 4, 8, 16, 32, ... candid
 The second design principle narrows the number of candidates. A keyboard can be too small or too large. The qwerty-keyboard is a good indication of the amount needed. So Odyschrift is related to the number system with base 64 or base 128. Odyschrift is the smallest of the two. There is no need for a larger keyboard, and 64 is large enough to contain the core of the symbol systems needed. 
 
 ### The symbols of Odyschrift
-Odyschrift uses [[input cycles]]. 64 is a power of 2 (2^6), a power of 4 (4^3) and a power of 8 (8^2). An Ody-symbol is represented by six binary numbers, or by three numbers out of a quaternary number system, or two octal numbers.  
+Odyschrift uses [[input cycles]]. 64 is a power of 2 (2^6), a power of 4 (4^3) and a power of 8 (8^2). An Ody-symbol is represented by six binary numbers, or by three numbers out of a quaternary number system, or two octal numbers. Binary 000000 (= 6 keystrokes), quaternary 000 (= 3 keystrokes),  or octal 00 (= 2 keystrokes). From these representations the quaternary form is most human friendly   
