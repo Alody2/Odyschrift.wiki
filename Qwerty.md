@@ -1,0 +1,1 @@
+Qwerty is a [[computer keyboard language]]. Its words are found on the caps of a qwerty-keyboard. In Qwerty most words are written with a single symbol. 
