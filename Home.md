@@ -3,7 +3,7 @@ Welcome to the Odyschrift wiki!
 ## Introduction
 This repository contains the code for applications of *Odyschrift*. 
 
-*Odyschrift* is a [computer language](<https://en.wikipedia.org/wiki/Computer_language>), such as *Qwerty*. *Qwerty* is the set of symbols on the caps of the keys on a qwerty-keyboard. *Qwerty* is the de facto standard for a computer language of this kind in a part of the western world on this moment (the year 2021). The assumption is that some users will take the trouble to learn *Odyschrift* for some applications. We hope to demonstrate the correctness of this assumption by applications in this repository. 
+*Odyschrift* is a [computer language](https://en.wikipedia.org/wiki/Computer_language), such as *Qwerty*. *Qwerty* is the set of symbols on the caps of the keys on a qwerty-keyboard. *Qwerty* is the de facto standard for a computer language of this kind in a part of the western world on this moment (the year 2021). The assumption is that some users will take the trouble to learn *Odyschrift* for some applications. We hope to demonstrate the correctness of this assumption by applications in this repository. 
 
 There are two design principles for *Odyschrift*. *Odyschrift* is a number system which has a base that is a power of 2 and is as human friendly as possible. 
 
