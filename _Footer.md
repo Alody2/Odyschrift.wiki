@@ -1,1 +1,1 @@
-Odyschrift is patented in the US (see US
+Odyschrift is patented in the US (see patent US 8,648,813 B2)
