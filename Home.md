@@ -13,7 +13,7 @@ The first principle makes the number systems with bases 4, 8, 16, 32, ... candid
 The second design principle narrows the number of candidates. A keyboard can be too small or too large. The qwerty-keyboard is a good indication of the amount needed. So Odyschrift is related to the number system with base 64 or base 128. Odyschrift is the smallest of the two. There is no need for a larger keyboard, and 64 is large enough to contain the core of the symbol systems needed. 
 
 ### The symbols of Odyschrift
-#### Not 64 but 4
+#### Only 4 needed
 64 is a large base for a number system. It is a huge task to design an individual symbol for each of its numbers and it will be a problem for users to learn all these individual symbols. The designer of the hexadecimal number system borrowed the 10 symbols of the known decimal number system and 6 letters from the Latin alphabet for its solution. Odyschrift is too large for such a solution. 
 
 Odyschrift downsized the task, by using [[input cycles]]. Input cycles can be used with computer keyboard languages which base is a radix in a calculation which results in the base of the computer keyboard language at hand. These radix for the base of Odyschrift are 2, 4 and 8. (2^6, 4^3 8^2 result in 64). An Ody-symbol is represented by typing 6 times one of 2 keys,  3 times one of 4 keys or 2 times one of 8 keys.  Odyschrift uses 4 keys and their 4 symbols to built Ody-symbols. The choice is made following the second design principle. A user needs a single hand to type the translation of Ody-symbols on a four-keys keyboard. That is more efficient than typing them with two fingers on a two-keys keyboard (less time is needed) or on a 8-keys keyboard (less space is needed). 
