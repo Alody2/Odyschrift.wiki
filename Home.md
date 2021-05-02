@@ -29,3 +29,6 @@ It is a lucky coincidence that the first four notes on a well known musical scal
 1. Every Ody-symbol starts with a consonant. The first sixteen with D, the second group of sixteen with R, followed by a group starting with M, the last group starts with F. 
 1. The middle letter is O for the first four of a group, E for the second group, I for the third group, and A for the last group of four.  
 1. Each group of four has an Ody-symbol that ends with D. That Ody-symbol is the first of its group. Ody-symbols which name ends with R are second, ending with M and F are last but one and last of the group. 
+
+##### Map of Ody-symbols
+The 64 Ody-symbols are divided in 4 groups of 16 Ody-symbols. Each of these groups is divided in 4 groups of 4 Ody-symbols. An abstract Ody-keyboard offers the Ody-symbols in this order on a . these groupsWhen a four-keyboard is used a 
