@@ -1,4 +1,4 @@
-Welcome to the Odyschrift wiki!
+Welcome to the Odyschrift wiki on [Github](https://en.wikipedia.org/wiki/GitHub)!
 
 ## Introduction
 This repository contains the code for applications of *Odyschrift*. 
