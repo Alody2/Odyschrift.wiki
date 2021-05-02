@@ -26,6 +26,6 @@ The Latin alphabet is a well known set of symbols for phonemes. Perhaps the Arab
 ##### DO, RE, MI and FA
 It is a lucky coincidence that the first four notes on a well known musical scale have names that consist of a consonant and a vowel and that no letter is used twice.  The hierarchical order of Ody-symbols is derived from the hierarchical order of the notes on this scale. 
 
-Every Ody-symbol starts with a consonant. 
-1. The first sixteen with D, the second group of sixteen with R, followed by a group starting with M, the last group starts with F. 
-1. The middle letter is O for the first four of a group, E for the second group, I for the third group, and A for the last group of four.  Each group of four has an Ody-symbol that ends with Ody-symbol with D. That Ody-symbol is the first of its group. Ody-symbols which name ends with R are second, ending with M and F are last but one and last of the group. 
+1. Every Ody-symbol starts with a consonant. The first sixteen with D, the second group of sixteen with R, followed by a group starting with M, the last group starts with F. 
+1. The middle letter is O for the first four of a group, E for the second group, I for the third group, and A for the last group of four.  
+1. Each group of four has an Ody-symbol that ends with D. That Ody-symbol is the first of its group. Ody-symbols which name ends with R are second, ending with M and F are last but one and last of the group. 
