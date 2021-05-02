@@ -22,3 +22,4 @@ Odyschrift downsized the task, by using [[input cycles]]. Input cycles can be us
 The four Ody-symbols are borrowed from the Latin alphabet. The first number has the letters D and O, the second the letters R and E, the third the letters M and I, the fourth and last the letters F and A. Reasons for this choice are:
 
 1. The hexadecimal number system uses the same Arabian symbols as the decimal number system uses. for numbers signal better that Odyschrift is a number system, they will confuse users, because the difference between Odyschrift and the decimal number system will be too small. will confuse Ody-symbols with decimal numbers.  
+1. tekst
