@@ -1,0 +1,1 @@
+Odyschrift is patented in the US (see US
